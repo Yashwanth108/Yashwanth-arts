@@ -126,3 +126,15 @@ button,.primary,input,textarea{border-radius:7px}.primary{background:#344f40;bor
 dialog{border-radius:14px;box-shadow:0 18px 70px #20292333}#preview .preview-image img{border-radius:6px}#preview .artwork-heading h2{font-weight:550}#preview .artwork-heading p,#preview #size-guide>p{color:#59665e}#preview .guide{border-radius:8px}#preview .sizes button,#preview .option{border-radius:7px}#preview .sizes button strong{font-weight:600}#preview .art-customization .booking{border-radius:10px;background:#e5ebe5}#preview .booking>h2{font-weight:500}#booking-modal #summary{background:#eef1ed;border-radius:8px}#booking-modal #booking-form label{color:#344f40}footer{background:#e5ebe5;padding:32px 20px}footer p{color:#59665e}
 @media(max-width:650px){.hero{padding:24px 0 20px}#artworks{padding-top:20px}.gallery{gap:12px}.art-info{padding:10px}.art-info strong{font-size:14px}header{padding-block:12px}#filters button{padding:6px 10px}dialog{border-radius:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Compact footer contact links */
+footer{padding:24px 16px}footer>.brand+p{margin:6px 0 12px}footer nav{gap:20px}
+.footer-contact{max-width:600px;margin:16px auto 0;padding:14px 0 16px;border-top:1px solid #cbd5cd;scroll-margin-top:90px}
+.footer-contact h2{font-size:17px;font-weight:550;margin:0 0 10px;letter-spacing:-.02em}
+.contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.contact-card{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 12px;min-height:40px;background:#f7f8f5;border:1px solid #cbd5cd;border-radius:7px;color:#344f40;transition:background .15s,border-color .15s}
+.contact-card:hover{background:#fff;border-color:#657d70}
+.contact-card svg{width:16px;height:16px;flex:none;fill:none;stroke:#526b5d;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.contact-card strong,.contact-card span{font-size:13px;font-weight:500;line-height:1.4}
+.footer-copyright{border-top:1px solid #cbd5cd;max-width:600px;margin:0 auto;padding-top:12px;font-size:12px}
+@media(max-width:480px){.contact-card{min-height:44px;padding:8px 10px}.contact-links{gap:6px}footer{padding:20px 12px}}
