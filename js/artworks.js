@@ -1,7 +1,7 @@
 const artworks = [
   {
     "id": 1,
-    "title": "HANUMAN",
+    "title": "LORD HANUMAN",
     "category": "Canvas Paintings",
     "thumbnail": "assets/artworks/thumbnails/hanuman.jpeg",
     "image": "assets/artworks/full/hanuman.jpeg",
@@ -99,8 +99,8 @@ const artworks = [
     "id": 11,
     "title": "CUSTOM PORTRAIT1",
     "category": "Portraits",
-    "thumbnail": "assets/artworks/thumbnails/Custom Portrait1.png",
-    "image": "assets/artworks/full/Custom Portrait1.png",
+    "thumbnail": "assets/artworks/thumbnails/Custom Portrait1.jpeg",
+    "image": "assets/artworks/full/Custom Portrait1.jpeg",
     "description": ""
   },
   {
@@ -115,8 +115,8 @@ const artworks = [
     "id": 13,
     "title": "CUSTOM PORTRAIT3",
     "category": "Portraits",
-    "thumbnail": "assets/artworks/thumbnails/Custom Portrait3.jpg",
-    "image": "assets/artworks/full/Custom Portrait3.jpg",
+    "thumbnail": "assets/artworks/thumbnails/Custom Portrait3.jpeg",
+    "image": "assets/artworks/full/Custom Portrait3.jpeg",
     "description": ""
   },
   {
@@ -149,6 +149,62 @@ const artworks = [
     "category": "Portraits",
     "thumbnail": "assets/artworks/thumbnails/Custom Portrait7.jpeg",
     "image": "assets/artworks/full/Custom Portrait7.jpeg",
+    "description": ""
+  },
+  {
+    "id": 18,
+    "title": "CUSTOM PORTRAIT8",
+    "category": "Portraits",
+    "thumbnail": "assets/artworks/thumbnails/Custom Portrait8.png",
+    "image": "assets/artworks/full/Custom Portrait8.png",
+    "description": ""
+  },
+  {
+    "id": 19,
+    "title": "CUSTOM PORTRAIT9",
+    "category": "Portraits",
+    "thumbnail": "assets/artworks/thumbnails/Custom Portrait9.jpg",
+    "image": "assets/artworks/full/Custom Portrait9.jpg",
+    "description": ""
+  },
+  {
+    "id": 20,
+    "title": "LORD GANAPATI",
+    "category": "Devotional",
+    "thumbnail": "assets/artworks/thumbnails/ganapati.jpeg",
+    "image": "assets/artworks/full/ganapati.jpeg",
+    "description": ""
+  },
+  {
+    "id": 21,
+    "title": "LORD VINAYAKA",
+    "category": "Devotional",
+    "thumbnail": "assets/artworks/thumbnails/vinayaka.jpeg",
+    "image": "assets/artworks/full/vinayaka.jpeg",
+    "description": ""
+  },
+  {
+    "id": 21,
+    "title": "LORD MAHADEV",
+    "category": "Devotional",
+    "thumbnail": "assets/artworks/thumbnails/mahadev.jpeg",
+    "image": "assets/artworks/full/mahadev.jpeg",
+    "description": ""
+  },
+  {
+    "id": 22,
+    "title": "LORD BAJARANGABALI",
+    "category": "Devotional",
+    "thumbnail": "assets/artworks/thumbnails/bajarangabali.jpeg",
+    "image": "assets/artworks/full/bajarangabali.jpeg",
+    "description": ""
+  },
+  {
+    "id": 23,
+    "title": "LORD MURUGAN",
+    "category": "Devotional",
+    "thumbnail": "assets/artworks/thumbnails/murugan.jpeg",
+    "image": "assets/artworks/full/murugan.jpeg",
     "description": ""
   }
 ];
